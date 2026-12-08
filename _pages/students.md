@@ -38,9 +38,7 @@ toc: true
     "GroupPicture_2012.jpg",
     "IMG_20130702_204028.jpg"
   ];
-  <!--const randomImage = images[Math.floor(Math.random() * images.length)];
-  document.getElementById("random-student-photo").src = 
-    "/assets/images/" + randomImage;-->
+  
   
   let currentIndex = localStorage.getItem("photoIndex");
 
