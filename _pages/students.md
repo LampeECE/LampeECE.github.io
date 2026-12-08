@@ -42,11 +42,18 @@ toc: true
   document.getElementById("random-student-photo").src = 
     "/assets/images/" + randomImage;-->
   
-  let currentIndex = parseInt(localStorage.getItem("photoIndex") || "-1", 10);
-  currentIndex = (currentIndex + 1) % images.length;
-  localStorage.setItem("photoIndex", currentIndex);
-  document.getElementById("random-student-photo").src =
+  let currentIndex = localStorage.getItem("photoIndex");
+
+  if (currentIndex === null) {
+    currentIndex = 0;
+  } else {
+    currentIndex = (parseInt(currentIndex, 10) + 1) % images.length;
+  }
+
+  document.getElementById("student-photo").src =
     "/assets/images/" + images[currentIndex];
+
+  localStorage.setItem("photoIndex", currentIndex);
   
 </script>
 
