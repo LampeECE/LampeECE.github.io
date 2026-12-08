@@ -15,7 +15,7 @@ toc: true
 
 <script>
   const images = [
-    "2026-12-004.jpg",
+    "2026-12-04.jpg",
     "2026-10-BTS.jpeg",
     "2024-dinner.jpg",
     "2024-capstone.jpeg",
