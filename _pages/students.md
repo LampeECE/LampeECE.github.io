@@ -38,21 +38,9 @@ toc: true
     "GroupPicture_2012.jpg",
     "IMG_20130702_204028.jpg"
   ];
-  
-  
-  let currentIndex = localStorage.getItem("photoIndex");
-
-  if (currentIndex === null) {
-    currentIndex = 0;
-  } else {
-    currentIndex = (parseInt(currentIndex, 10) + 1) % images.length;
-  }
-
-  document.getElementById("student-photo").src =
-    "/assets/images/" + images[currentIndex];
-
-  localStorage.setItem("photoIndex", currentIndex);
-  
+  const randomImage = images[Math.floor(Math.random() * images.length)];
+  document.getElementById("random-student-photo").src = 
+    "/assets/images/" + randomImage;
 </script>
 
 ## Students
